@@ -1,0 +1,25 @@
+panel,label,domain,n,M,eligible,flips,det_viol,budget_pct,paid,sep_b,sep_e,pack_width,simple,qbc_ent,qbc_mar,answers,uniform
+challenge23,LLMJudge,retrieval,25,24,239,10,0,50,13,0,3,1.0,0.0,0.0,0.0,0.0,0.0
+challenge23,LLMJudge,retrieval,25,24,239,10,0,75,19,0,10,4.0,0.67,3.0,2.0,2.67,0.33
+trec19-mean,TREC DL19,retrieval,43,61,1697,213,0,50,22,0,58,1.0,2.67,0.0,0.0,0.0,0.0
+trec19-mean,TREC DL19,retrieval,43,61,1697,213,0,75,33,10,213,31.0,24.67,31.0,27.0,34.0,4.33
+trec20-loosen,TREC DL20,retrieval,54,83,3173,242,0,50,27,240,242,173.0,184.67,10.0,0.0,5.0,0.33
+trec20-loosen,TREC DL20,retrieval,54,83,3173,242,0,75,41,241,242,232.0,232.67,77.0,107.33,141.0,9.33
+trec22-loosen,TREC DL22,retrieval,76,24,270,18,0,50,38,18,18,6.0,5.0,0.0,0.0,0.0,0.0
+trec22-loosen,TREC DL22,retrieval,76,24,270,18,0,75,57,18,18,14.0,14.67,2.0,2.0,2.0,0.67
+trec23-loosen,TREC DL23,retrieval,82,24,264,23,0,50,41,23,23,11.0,12.33,3.0,2.0,3.0,0.0
+trec23-loosen,TREC DL23,retrieval,82,24,264,23,0,75,62,23,23,23.0,23.0,8.0,14.33,16.0,1.0
+nq301,NQ301,qa,301,12,57,20,0,50,151,0,4,1.0,1.0,0.0,0.0,0.0,0.0
+nq301,NQ301,qa,301,12,57,20,0,75,226,1,17,7.0,7.0,6.0,5.67,6.67,0.0
+quac-opaque,QuAC (opaque),qa,1000,24,257,0,0,50,500,0,0,0.0,0.0,0.0,0.0,0.0,0.0
+quac-opaque,QuAC (opaque),qa,1000,24,257,0,0,75,750,0,0,0.0,0.0,0.0,0.0,0.0,0.0
+quac-normalized,QuAC (norm.),qa,1000,24,257,0,0,50,500,0,0,0.0,0.0,0.0,0.0,0.0,0.0
+quac-normalized,QuAC (norm.),qa,1000,24,257,0,0,75,750,0,0,0.0,0.0,0.0,0.0,0.0,0.0
+narrative-opaque,NarrativeQA (op.),qa,470,24,238,0,0,50,235,0,0,0.0,0.0,0.0,0.0,0.0,0.0
+narrative-opaque,NarrativeQA (op.),qa,470,24,238,0,0,75,353,0,0,0.0,0.0,0.0,0.0,0.0,0.0
+narrative-normalized,NarrativeQA (nm.),qa,470,24,238,0,0,50,235,0,0,0.0,0.0,0.0,0.0,0.0,0.0
+narrative-normalized,NarrativeQA (nm.),qa,470,24,238,0,0,75,353,0,0,0.0,0.0,0.0,0.0,0.0,0.0
+babi3-opaque,bAbI-3 (opaque),qa,1000,24,249,0,0,50,500,0,0,0.0,0.0,0.0,0.0,0.0,0.0
+babi3-opaque,bAbI-3 (opaque),qa,1000,24,249,0,0,75,750,0,0,0.0,0.0,0.0,0.0,0.0,0.0
+babi15-opaque,bAbI-15 (opaque),qa,1000,24,261,0,0,50,500,0,0,0.0,0.0,0.0,0.0,0.0,0.0
+babi15-opaque,bAbI-15 (opaque),qa,1000,24,261,0,0,75,750,0,0,0.0,0.0,0.0,0.0,0.0,0.0

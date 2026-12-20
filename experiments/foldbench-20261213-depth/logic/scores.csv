@@ -1,0 +1,16 @@
+board,model,n,retained,old,revised,eq_rows
+folio,Qwen3-30B-A3B,275,226,106,147,168
+folio,gemma-4-31B-it,275,226,108,187,168
+folio,gpt-4o-mini,275,226,106,156,168
+folio-fixed,Qwen3-30B-A3B,226,226,104,147,153
+folio-fixed,gemma-4-31B-it,226,226,107,187,153
+folio-fixed,gpt-4o-mini,226,226,104,156,153
+folio-resolved,Qwen3-30B-A3B,274,225,106,147,168
+folio-resolved,gemma-4-31B-it,274,225,108,187,168
+folio-resolved,gpt-4o-mini,274,225,106,156,168
+malls,Qwen3-30B-A3B,100,49,44,32,65
+malls,gemma-4-31B-it,100,49,54,46,65
+malls,gpt-4o-mini,100,49,40,27,65
+malls-fixed,Qwen3-30B-A3B,49,49,19,32,29
+malls-fixed,gemma-4-31B-it,49,49,26,46,29
+malls-fixed,gpt-4o-mini,49,49,18,27,29

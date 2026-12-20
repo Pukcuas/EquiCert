@@ -1,0 +1,9 @@
+{
+  "total_pairs_checked": 13544,
+  "exact_identity_matches": 13544,
+  "mismatches": 0,
+  "scores_sched_upgrades": 1,
+  "scores_sched_threshold_hits": 1,
+  "full_sched_upgrades": 75,
+  "full_sched_threshold_hits": 75
+}

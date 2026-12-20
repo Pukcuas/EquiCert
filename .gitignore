@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+experiments/acl2027-4pt-experiments/external_data/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz

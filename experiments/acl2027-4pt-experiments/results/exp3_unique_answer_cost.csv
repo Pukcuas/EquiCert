@@ -1,0 +1,5 @@
+source,tasks,rows,M,naive_evals,unique_calls_100pct,mean_uniq_per_row,dedup_saving_pct,pack_full_50row_ucalls,pack_full_50row_pct_of_naive,unif_50row_ucalls,qbc_50row_ucalls,ans_50row_ucalls,yes_50ucall_unif,yes_50ucall_bits,yes_50ucall_qbc,yes_50ucall_ans,yes_50ucall_full,rows_50ucall_full,rows_50ucall_qbc
+mmlu,57,5559,14,77826,8615,1.55,88.9,5510.0,7.1,4303.7,5543.7,5569.0,0.0,0.0,45.67,47.33,62.33,1961.3,1951.0
+platinum,14,3062,24,73488,5594,1.83,92.4,3798.3,5.2,2828.3,3847.0,3866.0,0.0,0.0,13.0,12.0,14.0,1012.0,1017.7
+chaos,3,4645,5,23225,7729,1.66,66.7,4846.0,20.9,3870.0,4904.0,4904.0,0.0,0.0,0.0,0.0,1.0,1804.7,1797.0
+wanli,1,4835,5,24175,6717,1.39,72.2,4248.0,17.6,3360.0,4300.0,4300.0,0.0,0.0,0.0,0.0,0.0,1602.7,1592.0

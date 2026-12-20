@@ -1,0 +1,53 @@
+{
+  "commit": "bac88aa1ca01c4b2fcf7ca05dad0a2c5623b2588",
+  "z3": "4.16.0",
+  "timeout_ms": 5000,
+  "models": [
+    "Qwen3-30B-A3B",
+    "gemma-4-31B-it",
+    "gpt-4o-mini"
+  ],
+  "inputs": {
+    "source/core/dataset/datasets/folio/dataset_rawpairs.jsonl": "9265b6d30f78e73d24b3676ce78de5e89939e89219de95956e863c8cd0262c30",
+    "source/core/dataset/datasets/malls/dataset_rawpairs.jsonl": "52888fbedbb005b393f880a17e73f2f664cbe0b6b20ef12c09f9e7a7ba54df95",
+    "source/core/formalism/fol/__init__.py": "8df0cc82bd359547ce09cb3c4dc8d17586deaf4e8426a7dd8c04bbf2b2776110",
+    "source/core/formalism/fol/ast.py": "416e3a568b16d1d838b267e9d8feeab16d0a51ad61b97628e2a2c62e73ba4567",
+    "source/core/formalism/fol/encoder_z3.py": "d3620ee17f9ed865d06bb48590131695db4b8b437daa4f62184490c1a95f5efe",
+    "source/core/formalism/fol/fol.py": "b74e8d21fc8e56b79976dc5f7198c127d9d237b1ba7fc9df4dfe2f7809809912",
+    "source/core/formalism/fol/parser.py": "eefaa655058b868c117908b21dc26b28f9d4cdbb0c13f903604efac0c5b78750",
+    "source/core/formalism/fol/signature.py": "ccb2ac86403118346de7ad025ddc39b8f682b570c9361ba0f3b7a76d9ffbe002",
+    "source/core/formalism/fol/solver_z3.py": "8c55335026dccbde52209dfcde37ec08da7dd0141d8e3e59598c8afcc792df1f",
+    "source/evaluation_results/pipeline2/automatic_regime/compute_accuracy.py": "5de70808f8a1922e4a5d15b0abacaa1c29a58ec54dcc66bd6bb38d75f2a93dfc",
+    "source/pipeline2/phi_hat_generation/results/folio__Qwen3-30B-A3B__P1.jsonl": "58c5516b1b9750a273b48bcfa3e3f079009d5072681a011c3004675135de14b1",
+    "source/pipeline2/phi_hat_generation/results/folio__gemma-4-31B-it__P1.jsonl": "4c0532f9146a60ac2076823424fd4a9c2ef94d5b363c731140c6255c999db165",
+    "source/pipeline2/phi_hat_generation/results/folio__gpt-4o-mini__P1.jsonl": "43ac769ad4082542622bbf91aff5ba91ea0457af2b7d0f49731b816a341f2491",
+    "source/pipeline2/phi_hat_generation/results/malls__Qwen3-30B-A3B__P1.jsonl": "d6cec62ea4e8889ff915fb8e399b7e003166ba2e8e4a5c6537d08a0464dde8b4",
+    "source/pipeline2/phi_hat_generation/results/malls__gemma-4-31B-it__P1.jsonl": "41ea75ef7906446deeef199cdc03d6a31464711dc78f404c7b1e112704c318f1",
+    "source/pipeline2/phi_hat_generation/results/malls__gpt-4o-mini__P1.jsonl": "bfe6b86e67532084e87ab5119c054df35bf55b763630371a501656f68ce7cfc0",
+    "source/requirements.txt": "6fa44869c638e40d393144ef65cc001ef0d2448212d6c10c3c1c0b071bf9dede"
+  },
+  "plan_sha256": "92cf34f9e3cad3a22d220739fd3da78fe4b9063d2aa800706068233179239f38",
+  "stats": {
+    "folio": {
+      "n": 275,
+      "retained": 226,
+      "unresolved_rows": [
+        "story_363"
+      ],
+      "stale_reference": 75,
+      "stale_label": 68,
+      "empty": 2,
+      "unparsed": 59
+    },
+    "malls": {
+      "n": 100,
+      "retained": 49,
+      "unresolved_rows": [],
+      "stale_reference": 15,
+      "stale_label": 21,
+      "empty": 0,
+      "unparsed": 7
+    }
+  },
+  "traces": 540
+}

@@ -1,0 +1,7 @@
+method,mmlu_mean,mmlu_sd,mmlu_min,mmlu_max,mmlu_var_tasks,plat_mean,plat_sd,plat_min,plat_max,plat_var_tasks,chaos_mean
+pack_full,82.0,0.0,82,82,43,43.0,0.0,43,43,12,2.0
+pack_simple,80.0,1.05,79,82,50,43.2,0.63,42,44,14,2.0
+pack_unanimous,77.1,1.45,75,78,45,31.5,0.97,30,33,14,2.0
+pack_bits,65.0,1.05,64,66,46,20.0,0.0,20,20,11,0.0
+qbc_margin,72.3,0.48,72,73,54,28.0,0.0,28,28,14,2.0
+answers,71.6,0.52,71,72,52,29.0,0.0,29,29,13,2.0

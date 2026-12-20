@@ -1,0 +1,18 @@
+[
+  {"panel": "retacred-dev", "budget_pct": 25, "method": "unif_fpc_unadj95", "tp": 4.7, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 25, "method": "unif_fpc_bh05", "tp": 0.3, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 25, "method": "unif_fpc_bonf05", "tp": 0.3, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 25, "method": "unif_serfling_bonf05", "tp": 0.0, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 25, "method": "unif_ebcs_unadj05", "tp": 2.0, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 25, "method": "unif_ebcs_bonf05", "tp": 0.0, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 25, "method": "equicert_full_det", "tp": 6.0, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 25, "method": "equicert_simple_det", "tp": 7.0, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 50, "method": "unif_fpc_unadj95", "tp": 7.3, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 50, "method": "unif_fpc_bh05", "tp": 3.7, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 50, "method": "unif_fpc_bonf05", "tp": 3.0, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 50, "method": "unif_serfling_bonf05", "tp": 0.0, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 50, "method": "unif_ebcs_unadj05", "tp": 4.7, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 50, "method": "unif_ebcs_bonf05", "tp": 1.7, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 50, "method": "equicert_full_det", "tp": 14.0, "fp": 0.0},
+  {"panel": "retacred-dev", "budget_pct": 50, "method": "equicert_simple_det", "tp": 14.0, "fp": 0.0}
+]

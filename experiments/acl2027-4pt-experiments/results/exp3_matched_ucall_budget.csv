@@ -1,0 +1,15 @@
+source,method,ucalls,yes_mean,yes_sd
+mmlu,pack_full,5510.0,82.0,0.0
+mmlu,pack_simple,5482.3,79.67,1.53
+mmlu,pack_unanimous,5506.0,74.67,1.15
+mmlu,pack_bits,5508.0,69.0,0.0
+mmlu,qbc_margin,5510.0,73.33,0.58
+mmlu,answers,5510.0,70.33,0.58
+mmlu,uniform,5510.0,5.33,2.08
+platinum,pack_full,3798.3,43.0,0.0
+platinum,pack_simple,3790.7,42.67,0.58
+platinum,pack_unanimous,3798.3,29.0,0.0
+platinum,pack_bits,3795.3,28.67,0.58
+platinum,qbc_margin,3798.3,28.0,0.0
+platinum,answers,3798.3,29.0,0.0
+platinum,uniform,3798.3,0.0,0.0

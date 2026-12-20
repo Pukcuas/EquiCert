@@ -1,0 +1,234 @@
+{
+  "ext_8_pos_50": {
+    "pack_width_vs_qbc_ent": {
+      "n_tasks": 8,
+      "total_flips": 545,
+      "delta_flips": 180.0,
+      "micro_pp": 33.03,
+      "micro_ci95": [
+        1.81,
+        62.56
+      ],
+      "macro_pp": 18.87,
+      "macro_ci95": [
+        5.06,
+        35.71
+      ],
+      "wins": 6,
+      "ties": 2,
+      "losses": 0,
+      "sign_p": 0.03125
+    },
+    "pack_width_vs_qbc_mar": {
+      "n_tasks": 8,
+      "total_flips": 545,
+      "delta_flips": 191.0,
+      "micro_pp": 35.05,
+      "micro_ci95": [
+        1.86,
+        66.42
+      ],
+      "macro_pp": 19.93,
+      "macro_ci95": [
+        5.12,
+        37.96
+      ],
+      "wins": 6,
+      "ties": 2,
+      "losses": 0,
+      "sign_p": 0.03125
+    },
+    "pack_width_vs_answers": {
+      "n_tasks": 8,
+      "total_flips": 545,
+      "delta_flips": 185.0,
+      "micro_pp": 33.94,
+      "micro_ci95": [
+        1.81,
+        64.43
+      ],
+      "macro_pp": 19.13,
+      "macro_ci95": [
+        5.06,
+        36.59
+      ],
+      "wins": 6,
+      "ties": 2,
+      "losses": 0,
+      "sign_p": 0.03125
+    },
+    "simple_vs_qbc_ent": {
+      "n_tasks": 8,
+      "total_flips": 545,
+      "delta_flips": 192.67,
+      "micro_pp": 35.35,
+      "micro_ci95": [
+        2.06,
+        66.83
+      ],
+      "macro_pp": 18.35,
+      "macro_ci95": [
+        3.63,
+        37.21
+      ],
+      "wins": 5,
+      "ties": 3,
+      "losses": 0,
+      "sign_p": 0.0625
+    },
+    "simple_vs_qbc_mar": {
+      "n_tasks": 8,
+      "total_flips": 545,
+      "delta_flips": 203.67,
+      "micro_pp": 37.37,
+      "micro_ci95": [
+        2.06,
+        70.64
+      ],
+      "macro_pp": 19.41,
+      "macro_ci95": [
+        3.63,
+        39.4
+      ],
+      "wins": 5,
+      "ties": 3,
+      "losses": 0,
+      "sign_p": 0.0625
+    },
+    "simple_vs_answers": {
+      "n_tasks": 8,
+      "total_flips": 545,
+      "delta_flips": 197.67,
+      "micro_pp": 36.27,
+      "micro_ci95": [
+        2.06,
+        68.69
+      ],
+      "macro_pp": 18.61,
+      "macro_ci95": [
+        3.63,
+        37.9
+      ],
+      "wins": 5,
+      "ties": 3,
+      "losses": 0,
+      "sign_p": 0.0625
+    }
+  },
+  "all_31_pos_50": {
+    "pack_width_vs_qbc_ent": {
+      "n_tasks": 31,
+      "total_flips": 745,
+      "delta_flips": 204.67,
+      "micro_pp": 27.47,
+      "micro_ci95": [
+        3.93,
+        52.18
+      ],
+      "macro_pp": 12.17,
+      "macro_ci95": [
+        5.73,
+        19.61
+      ],
+      "wins": 13,
+      "ties": 18,
+      "losses": 0,
+      "sign_p": 0.00024
+    },
+    "pack_width_vs_qbc_mar": {
+      "n_tasks": 31,
+      "total_flips": 745,
+      "delta_flips": 215.33,
+      "micro_pp": 28.9,
+      "micro_ci95": [
+        3.96,
+        55.22
+      ],
+      "macro_pp": 11.73,
+      "macro_ci95": [
+        5.69,
+        18.47
+      ],
+      "wins": 13,
+      "ties": 18,
+      "losses": 0,
+      "sign_p": 0.00024
+    },
+    "pack_width_vs_answers": {
+      "n_tasks": 31,
+      "total_flips": 745,
+      "delta_flips": 209.33,
+      "micro_pp": 28.1,
+      "micro_ci95": [
+        3.96,
+        53.65
+      ],
+      "macro_pp": 12.71,
+      "macro_ci95": [
+        6.25,
+        19.89
+      ],
+      "wins": 13,
+      "ties": 18,
+      "losses": 0,
+      "sign_p": 0.00024
+    },
+    "simple_vs_qbc_ent": {
+      "n_tasks": 31,
+      "total_flips": 745,
+      "delta_flips": 215.67,
+      "micro_pp": 28.95,
+      "micro_ci95": [
+        4.01,
+        55.38
+      ],
+      "macro_pp": 11.35,
+      "macro_ci95": [
+        5.12,
+        18.26
+      ],
+      "wins": 12,
+      "ties": 19,
+      "losses": 0,
+      "sign_p": 0.00049
+    },
+    "simple_vs_qbc_mar": {
+      "n_tasks": 31,
+      "total_flips": 745,
+      "delta_flips": 226.34,
+      "micro_pp": 30.38,
+      "micro_ci95": [
+        3.9,
+        58.33
+      ],
+      "macro_pp": 10.9,
+      "macro_ci95": [
+        4.98,
+        17.53
+      ],
+      "wins": 12,
+      "ties": 19,
+      "losses": 0,
+      "sign_p": 0.00049
+    },
+    "simple_vs_answers": {
+      "n_tasks": 31,
+      "total_flips": 745,
+      "delta_flips": 220.34,
+      "micro_pp": 29.58,
+      "micro_ci95": [
+        4.02,
+        56.83
+      ],
+      "macro_pp": 11.88,
+      "macro_ci95": [
+        5.54,
+        18.86
+      ],
+      "wins": 12,
+      "ties": 19,
+      "losses": 0,
+      "sign_p": 0.00049
+    }
+  }
+}

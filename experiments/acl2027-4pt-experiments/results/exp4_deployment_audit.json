@@ -1,0 +1,41 @@
+{
+  "mmlu": {
+    "rows": 5559,
+    "M": 14,
+    "hit_rows": 5361,
+    "gold_leak_pct": 96.4,
+    "all_hit_pct": 61.3,
+    "all_miss_pct": 3.6,
+    "mean_uniq": 1.55,
+    "raw_csv_bytes": 9106869,
+    "named_wrong_bytes": 2801,
+    "full_packet_bytes": 1287
+  },
+  "platinum": {
+    "rows": 3062,
+    "M": 24,
+    "hit_rows": 2910,
+    "gold_leak_pct": 95.0,
+    "all_hit_pct": 61.8,
+    "all_miss_pct": 5.0,
+    "mean_uniq": 1.83,
+    "raw_response_bytes": 44541615,
+    "full_packet_bytes": 1564,
+    "raw_vs_full_ratio": 28479.3
+  },
+  "chaos": {
+    "rows": 4645,
+    "M": 5,
+    "hit_rows": 4003,
+    "gold_leak_pct": 86.2,
+    "all_hit_pct": 28.1,
+    "all_miss_pct": 13.8,
+    "mean_uniq": 1.66
+  },
+  "wanli": {
+    "rows": 4835,
+    "M": 5,
+    "hit_rows": 3401,
+    "gold_leak_pct": 70.3
+  }
+}
