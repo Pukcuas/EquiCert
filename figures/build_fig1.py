@@ -174,13 +174,16 @@ def cylinder_icon(cx, cy, w, h, top_col, body_col, str_col, label="", sub_txt=""
 
 
 def repeat_cycle_icon(cx, cy):
-    """EssenceBench signature green + orange dual curved repeat arrows straddling the dashed border!"""
+    """Crisp, symmetric green + orange dual circular-arc repeat arrows straddling the right dashed border."""
+    # Exact circular arcs of radius R=14.5 with generous arrowheads, fully inside [-23..+23, -23..+23]
     return f'''<g transform="translate({cx},{cy})">
-      <rect x="-24" y="-22" width="48" height="44" rx="10" fill="#FFFFFF"/>
-      <path d="M3,-15 C15,-14 19,-4 15,8" fill="none" stroke="#F97316" stroke-width="5.2" stroke-linecap="round"/>
-      <polygon points="10,16 22,9 11,3" fill="#F97316"/>
-      <path d="M-3,15 C-15,14 -19,4 -15,-8" fill="none" stroke="#10B981" stroke-width="5.2" stroke-linecap="round"/>
-      <polygon points="-10,-16 -22,-9 -11,-3" fill="#10B981"/>
+      <circle cx="0" cy="0" r="23.5" fill="#FFFFFF"/>
+      <!-- Upper-right to lower-right clockwise orange arc -->
+      <path d="M 3.2,-14.6 A 15,15 0 0,1 13.4,6.8" fill="none" stroke="#EA580C" stroke-width="4.8" stroke-linecap="round"/>
+      <polygon points="8.0,15.4 19.8,8.4 9.2,2.2" fill="#EA580C"/>
+      <!-- Lower-left to upper-left clockwise green arc -->
+      <path d="M -3.2,14.6 A 15,15 0 0,1 -13.4,-6.8" fill="none" stroke="#059669" stroke-width="4.8" stroke-linecap="round"/>
+      <polygon points="-8.0,-15.4 -19.8,-8.4 -9.2,-2.2" fill="#059669"/>
     </g>'''
 
 
@@ -279,19 +282,19 @@ def draw_score_matrix(x0, y0, col_headers, grid, models=("violet_star", "blue_lo
 # ---------------------------------------------------------------------------
 
 def build_svg() -> str:
-    W, H = 1060, 622
+    W, H = 1086, 624
     parts = []
 
-    fx, fy, fw, fh = 10, 8, 1040, 606
-    y_div1 = 208
-    y_div2 = 416
+    fx, fy, fw, fh = 12, 9, 1040, 606
+    y_div1 = 209
+    y_div2 = 417
 
     parts.append(
         f'<rect x="{fx}" y="{fy}" width="{fw}" height="{fh}" rx="34" '
-        f'fill="#FFFFFF" stroke="#1E3A5F" stroke-width="2.2" stroke-dasharray="10,7"/>'
+        f'fill="#FFFFFF" stroke="#1E3A5F" stroke-width="2.4" stroke-dasharray="10,7"/>'
     )
-    parts.append(f'<line x1="{fx+1}" y1="{y_div1}" x2="{fx+fw-1}" y2="{y_div1}" stroke="#334155" stroke-width="1.6" stroke-dasharray="8,6"/>')
-    parts.append(f'<line x1="{fx+1}" y1="{y_div2}" x2="{fx+fw-1}" y2="{y_div2}" stroke="#334155" stroke-width="1.6" stroke-dasharray="8,6"/>')
+    parts.append(f'<line x1="{fx+1}" y1="{y_div1}" x2="{fx+fw-1}" y2="{y_div1}" stroke="#334155" stroke-width="1.8" stroke-dasharray="8,6"/>')
+    parts.append(f'<line x1="{fx+1}" y1="{y_div2}" x2="{fx+fw-1}" y2="{y_div2}" stroke="#334155" stroke-width="1.8" stroke-dasharray="8,6"/>')
 
     # =========================================================================
     # LANE 1: STEP 1 — ARCHIVE ENCODING (y = 8..208)
@@ -536,10 +539,10 @@ def build_svg() -> str:
     parts.append(f'<rect x="{rmx + 1*(rcw+2) - 2}" y="{rmy - 2}" width="{rcw + 4}" height="{4*(rch+2) + 2}" rx="4" fill="none" stroke="#D97706" stroke-width="1.8"/>')
     parts.append('<text x="945" y="370" text-anchor="middle" class="lbl-xs-amber-bold">1 Paid Row &#x2192; All M Systems</text>')
     parts.append(f'<text x="945" y="384" text-anchor="middle" class="micro-muted">Reveals (r{sub("i","8")}, y{sub("i1","8")},&#x2026;,y{sub("iM","8")})</text>')
-    parts.append('<text x="1016" y="401" text-anchor="end" class="lbl-xs-bold">Repeat 5%</text>')
+    parts.append('<text x="1020" y="402" text-anchor="end" class="lbl-xs-bold">Repeat 5%</text>')
 
-    # SIGNATURE ESSENCEBENCH DUAL-COLOR CURVED REPEAT ICON ON RIGHT DASHED BORDER!
-    parts.append(repeat_cycle_icon(fx + fw - 4, y_div2))
+    # SIGNATURE ESSENCEBENCH DUAL-COLOR CURVED REPEAT ICON ON RIGHT DASHED BORDER (fully unclipped!)
+    parts.append(repeat_cycle_icon(fx + fw, y_div2))
 
     # =========================================================================
     # LANE 3: STEP 3 — EXACT VERIFICATION (y = 416..614)
@@ -643,49 +646,49 @@ def build_svg() -> str:
     parts.append('<text x="920" y="591" text-anchor="middle" class="lbl-xs-green">Platinum 43/104 (vs. B*=26)</text>')
 
     svg = f'''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
   <defs>
     <linearGradient id="grayArrowH" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E5E7EB"/>
-      <stop offset="100%" stop-color="#CBD5E1"/>
+      <stop offset="0%" stop-color="#D1D5DB"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
     </linearGradient>
     <style>
       .step-num {{ font-family: {FONT_MAIN}; font-size: 17px; font-weight: 700; fill: #FFFFFF; }}
-      .step-hdr {{ font-family: {FONT_MAIN}; font-size: 15.2px; font-weight: 700; fill: #111827; }}
-      .lbl-sm {{ font-family: {FONT_MAIN}; font-size: 12.8px; fill: #1F2937; }}
-      .lbl-sm-bold {{ font-family: {FONT_MAIN}; font-size: 13.0px; font-weight: 700; fill: #111827; }}
-      .lbl-sm-navy {{ font-family: {FONT_MAIN}; font-size: 13.0px; font-weight: 700; fill: #1E3A5F; }}
-      .lbl-sm-green {{ font-family: {FONT_MAIN}; font-size: 13.0px; font-weight: 700; fill: #065F46; }}
-      .lbl-sm-purp {{ font-family: {FONT_MAIN}; font-size: 13.0px; font-weight: 700; fill: #5B21B6; }}
-      .lbl-xs {{ font-family: {FONT_MAIN}; font-size: 11.6px; fill: #374151; }}
-      .lbl-xs-bold {{ font-family: {FONT_MAIN}; font-size: 11.6px; font-weight: 700; fill: #111827; }}
-      .lbl-xs-white {{ font-family: {FONT_MAIN}; font-size: 12.0px; font-weight: 700; fill: #FFFFFF; }}
-      .lbl-xs-muted {{ font-family: {FONT_MAIN}; font-size: 11.6px; font-weight: 700; fill: #6B7280; }}
-      .lbl-xs-red {{ font-family: {FONT_MAIN}; font-size: 11.6px; font-weight: 700; fill: #B91C1C; }}
-      .lbl-xs-green {{ font-family: {FONT_MAIN}; font-size: 11.6px; font-weight: 700; fill: #047857; }}
-      .lbl-xs-purp {{ font-family: {FONT_MAIN}; font-size: 11.6px; font-weight: 700; fill: #5B21B6; }}
-      .lbl-xs-blue {{ font-family: {FONT_MAIN}; font-size: 11.6px; font-weight: 700; fill: #1D4ED8; }}
-      .lbl-xs-navy {{ font-family: {FONT_MAIN}; font-size: 11.6px; font-weight: 700; fill: #1E3A5F; }}
-      .lbl-xs-amber {{ font-family: {FONT_MAIN}; font-size: 11.4px; fill: #92400E; }}
-      .lbl-xs-amber-bold {{ font-family: {FONT_MAIN}; font-size: 11.4px; font-weight: 700; fill: #92400E; }}
-      .micro-bold {{ font-family: {FONT_MAIN}; font-size: 10.6px; font-weight: 700; fill: #1F2937; }}
-      .micro-muted {{ font-family: {FONT_MAIN}; font-size: 10.5px; fill: #4B5563; }}
-      .micro-muted-bold {{ font-family: {FONT_MAIN}; font-size: 10.5px; font-weight: 700; fill: #475569; }}
-      .micro-white-bold {{ font-family: {FONT_MAIN}; font-size: 10.6px; font-weight: 700; fill: #FFFFFF; }}
-      .micro-mint {{ font-family: {FONT_MAIN}; font-size: 10.3px; fill: #A7F3D0; }}
-      .micro-green {{ font-family: {FONT_MAIN}; font-size: 10.4px; fill: #065F46; }}
-      .micro-green-bold {{ font-family: {FONT_MAIN}; font-size: 10.5px; font-weight: 700; fill: #065F46; }}
-      .micro-purp {{ font-family: {FONT_MAIN}; font-size: 10.4px; fill: #4C1D95; }}
-      .micro-purp-bold {{ font-family: {FONT_MAIN}; font-size: 10.5px; font-weight: 700; fill: #5B21B6; }}
-      .micro-blue-bold {{ font-family: {FONT_MAIN}; font-size: 10.5px; font-weight: 700; fill: #1D4ED8; }}
-      .micro-amber-bold {{ font-family: {FONT_MAIN}; font-size: 10.5px; font-weight: 700; fill: #92400E; }}
-      .micro-red-bold {{ font-family: {FONT_MAIN}; font-size: 10.5px; font-weight: 700; fill: #991B1B; }}
-      .micro-navy {{ font-family: {FONT_MAIN}; font-size: 10.4px; fill: #1E40AF; }}
-      .micro-navy-bold {{ font-family: {FONT_MAIN}; font-size: 10.5px; font-weight: 700; fill: #1E3A5F; }}
-      .math-sm {{ font-family: {FONT_MATH}; font-size: 13.4px; fill: #111827; }}
-      .math-xs-purp {{ font-family: {FONT_MATH}; font-size: 11.6px; fill: #4C1D95; }}
-      .math-xs-green {{ font-family: {FONT_MATH}; font-size: 11.5px; fill: #065F46; }}
-      .math-xs-red {{ font-family: {FONT_MATH}; font-size: 11.5px; fill: #991B1B; }}
+      .step-hdr {{ font-family: {FONT_MAIN}; font-size: 15.4px; font-weight: 700; fill: #0F172A; }}
+      .lbl-sm {{ font-family: {FONT_MAIN}; font-size: 13.0px; fill: #1E293B; }}
+      .lbl-sm-bold {{ font-family: {FONT_MAIN}; font-size: 13.2px; font-weight: 700; fill: #0F172A; }}
+      .lbl-sm-navy {{ font-family: {FONT_MAIN}; font-size: 13.2px; font-weight: 700; fill: #1E3A5F; }}
+      .lbl-sm-green {{ font-family: {FONT_MAIN}; font-size: 13.2px; font-weight: 700; fill: #065F46; }}
+      .lbl-sm-purp {{ font-family: {FONT_MAIN}; font-size: 13.2px; font-weight: 700; fill: #5B21B6; }}
+      .lbl-xs {{ font-family: {FONT_MAIN}; font-size: 11.8px; fill: #1F2937; }}
+      .lbl-xs-bold {{ font-family: {FONT_MAIN}; font-size: 11.8px; font-weight: 700; fill: #0F172A; }}
+      .lbl-xs-white {{ font-family: {FONT_MAIN}; font-size: 12.2px; font-weight: 700; fill: #FFFFFF; }}
+      .lbl-xs-muted {{ font-family: {FONT_MAIN}; font-size: 11.8px; font-weight: 700; fill: #475569; }}
+      .lbl-xs-red {{ font-family: {FONT_MAIN}; font-size: 11.8px; font-weight: 700; fill: #B91C1C; }}
+      .lbl-xs-green {{ font-family: {FONT_MAIN}; font-size: 11.8px; font-weight: 700; fill: #047857; }}
+      .lbl-xs-purp {{ font-family: {FONT_MAIN}; font-size: 11.8px; font-weight: 700; fill: #5B21B6; }}
+      .lbl-xs-blue {{ font-family: {FONT_MAIN}; font-size: 11.8px; font-weight: 700; fill: #1D4ED8; }}
+      .lbl-xs-navy {{ font-family: {FONT_MAIN}; font-size: 11.8px; font-weight: 700; fill: #1E3A5F; }}
+      .lbl-xs-amber {{ font-family: {FONT_MAIN}; font-size: 11.6px; fill: #92400E; }}
+      .lbl-xs-amber-bold {{ font-family: {FONT_MAIN}; font-size: 11.6px; font-weight: 700; fill: #78350F; }}
+      .micro-bold {{ font-family: {FONT_MAIN}; font-size: 10.9px; font-weight: 700; fill: #0F172A; }}
+      .micro-muted {{ font-family: {FONT_MAIN}; font-size: 10.8px; fill: #334155; }}
+      .micro-muted-bold {{ font-family: {FONT_MAIN}; font-size: 10.8px; font-weight: 700; fill: #334155; }}
+      .micro-white-bold {{ font-family: {FONT_MAIN}; font-size: 10.9px; font-weight: 700; fill: #FFFFFF; }}
+      .micro-mint {{ font-family: {FONT_MAIN}; font-size: 10.5px; fill: #D1FAE5; }}
+      .micro-green {{ font-family: {FONT_MAIN}; font-size: 10.7px; fill: #065F46; }}
+      .micro-green-bold {{ font-family: {FONT_MAIN}; font-size: 10.8px; font-weight: 700; fill: #065F46; }}
+      .micro-purp {{ font-family: {FONT_MAIN}; font-size: 10.7px; fill: #4C1D95; }}
+      .micro-purp-bold {{ font-family: {FONT_MAIN}; font-size: 10.8px; font-weight: 700; fill: #5B21B6; }}
+      .micro-blue-bold {{ font-family: {FONT_MAIN}; font-size: 10.8px; font-weight: 700; fill: #1D4ED8; }}
+      .micro-amber-bold {{ font-family: {FONT_MAIN}; font-size: 10.8px; font-weight: 700; fill: #78350F; }}
+      .micro-red-bold {{ font-family: {FONT_MAIN}; font-size: 10.8px; font-weight: 700; fill: #991B1B; }}
+      .micro-navy {{ font-family: {FONT_MAIN}; font-size: 10.7px; fill: #1E3A8A; }}
+      .micro-navy-bold {{ font-family: {FONT_MAIN}; font-size: 10.8px; font-weight: 700; fill: #1E3A5F; }}
+      .math-sm {{ font-family: {FONT_MATH}; font-size: 13.6px; fill: #0F172A; }}
+      .math-xs-purp {{ font-family: {FONT_MATH}; font-size: 11.8px; fill: #4C1D95; }}
+      .math-xs-green {{ font-family: {FONT_MATH}; font-size: 11.7px; fill: #065F46; }}
+      .math-xs-red {{ font-family: {FONT_MATH}; font-size: 11.7px; fill: #991B1B; }}
     </style>
   </defs>
 
@@ -705,8 +708,8 @@ def main():
     with open(svg_path, "w", encoding="utf-8") as f:
         f.write(svg)
     subprocess.run(["/opt/homebrew/bin/rsvg-convert", "-f", "pdf", "-o", pdf_path, svg_path], check=True)
-    subprocess.run(["/opt/homebrew/bin/rsvg-convert", "-f", "png", "-w", "2400", "-o", png_path, svg_path], check=True)
-    print("Rendered polished EssenceBench-style Figure 1!")
+    subprocess.run(["/opt/homebrew/bin/rsvg-convert", "-f", "png", "-w", "3600", "-o", png_path, svg_path], check=True)
+    print("Rendered ultra-sharp EssenceBench-style Figure 1 (3600px PNG + lossless vector PDF)!")
 
 
 if __name__ == "__main__":
